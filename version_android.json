@@ -1,5 +1,5 @@
 {
-  "version": "1.0.74",
+  "version": "1.0.75",
   "url": "https://raw.githubusercontent.com/Haiminh2023/docbaogrid/main/docbao.koplugin_android_update_pack.zip",
-   "changelog": "Thêm nút chuyển trang truyện + thêm mã PIN khoá chức năng"
+   "changelog": "Fix lỗi wifi"
 }
